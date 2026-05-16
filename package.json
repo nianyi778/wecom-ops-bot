@@ -1,0 +1,15 @@
+{
+  "name": "wecom-ops-bot",
+  "version": "1.0.0",
+  "description": "企业微信智能机器人 · 服务器自动化运维助手",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "pm2": "pm2 start index.js --name ops-bot"
+  },
+  "keywords": ["wecom", "ops", "bot", "devops", "pm2", "monitoring"],
+  "license": "MIT",
+  "dependencies": {
+    "@wecom/aibot-node-sdk": "^1.0.0"
+  }
+}
